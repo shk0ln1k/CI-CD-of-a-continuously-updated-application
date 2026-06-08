@@ -3,7 +3,7 @@
 Этот проект демонстрирует запуск полноценного веб-приложения с базой данных, кешем и reverse-proxy через Docker Compose.
 
 ## Структура репозитория
-
+```
 CI-CD-of-a-continuously-updated-application/
 ├── .gitignore
 ├── .env.example
@@ -18,7 +18,7 @@ CI-CD-of-a-continuously-updated-application/
 │   └── default.conf
 └── db/
     └── init.sql
-
+```
 ## Быстрый старт
 
 1. Склонируйте репозиторий и переключитесь на ветку `docker`:
